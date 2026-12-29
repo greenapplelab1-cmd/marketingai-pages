@@ -1,0 +1,6 @@
+body { margin: 0; background: #fff; color: #1b2a21; font: 17px/1.8 "Segoe UI", Tahoma, Arial, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1, h2 { color: #14663d; line-height: 1.4; }
+h2 { margin-top: 2rem; font-size: 1.25rem; }
+a { color: #14663d; }
+section + section { margin-top: 3rem; border-top: 1px solid #cfd8d2; }
